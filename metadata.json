@@ -1,0 +1,6 @@
+{
+  "name": "Mai Jnr Shop",
+  "description": "Offline-first mobile POS, clothing inventory, sales tracking, and end-of-day closing app for Mai Jnr Shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
